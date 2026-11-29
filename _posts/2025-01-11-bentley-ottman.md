@@ -13,6 +13,14 @@ _The Martinez-Rueda algorithm computes boolean operations between polygons. It c
 
 Update 2026-10-24: Added the alternative interpretation of clockwise/counter-clockwise for `is_above` and removed the fallback for a vertical line.
 
+This is part of a group of articles on the Martinez-Rueda Polygon algorithm. The other articles are:
+- [Segment to paths][graph-computation].
+- [Fill rules][fill-rules].
+
+[bently-ottman]: {{ "mathematics/2025/01/11/bentley-ottman.html" | relative_url }}
+[graph-computation]: {{ "mathematics/2026/11/28/graph-computation.html" | relative_url }}
+[fill-rules]: {{ "mathematics/2026/11/29/fill-rules.html" | relative_url }}
+
 [PolygonAlgorithms.jl]: https://github.com/LiorSinai/PolygonAlgorithms.jl
 [polygon_clipping]: https://en.wikipedia.org/wiki/Clipping_(computer_graphics)
 [martinez_rueda_paper]: https://www.researchgate.net/publication/220163820_A_new_algorithm_for_computing_Boolean_operations_on_polygons
